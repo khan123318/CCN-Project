@@ -1,1 +1,21 @@
+Phase 3 Baseline Reference
 
+Phase 3 is based on the validated Phase 2 topology.
+
+H1: 10.0.1.10/24
+H2: 10.0.1.20/24
+
+Switches:
+S1, S2, S3, S4
+
+Inter-switch links:
+S1-S2
+S2-S4
+S1-S3
+S3-S4
+S1-S4
+
+Candidate paths:
+P1: H1-S1-S4-H2
+P2: H1-S1-S2-S4-H2
+P3: H1-S1-S3-S4-H2
