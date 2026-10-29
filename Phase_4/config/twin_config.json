@@ -1,0 +1,129 @@
+
+{
+    "network": {
+        "name": "Energy-Aware Network Digital Twin",
+        "hosts": {
+            "H1": {
+                "ip": "10.0.1.10/24",
+                "role": "source"
+            },
+            "H2": {
+                "ip": "10.0.1.20/24",
+                "role": "destination"
+            }
+        },
+        "switches": {
+            "S1": {
+                "dpid": 1
+            },
+            "S2": {
+                "dpid": 2
+            },
+            "S3": {
+                "dpid": 3
+            },
+            "S4": {
+                "dpid": 4
+            }
+        }
+    },
+
+    "links": [
+        {
+            "id": "L1",
+            "source": "H1",
+            "destination": "S1",
+            "capacity_mbps": null
+        },
+        {
+            "id": "L2",
+            "source": "S4",
+            "destination": "H2",
+            "capacity_mbps": null
+        },
+        {
+            "id": "L3",
+            "source": "S1",
+            "destination": "S2",
+            "capacity_mbps": 10
+        },
+        {
+            "id": "L4",
+            "source": "S2",
+            "destination": "S4",
+            "capacity_mbps": 10
+        },
+        {
+            "id": "L5",
+            "source": "S1",
+            "destination": "S3",
+            "capacity_mbps": 10
+        },
+        {
+            "id": "L6",
+            "source": "S3",
+            "destination": "S4",
+            "capacity_mbps": 10
+        },
+        {
+            "id": "L7",
+            "source": "S1",
+            "destination": "S4",
+            "capacity_mbps": 10
+        }
+    ],
+
+    "paths": {
+        "P1": [
+            "H1",
+            "S1",
+            "S4",
+            "H2"
+        ],
+        "P2": [
+            "H1",
+            "S1",
+            "S2",
+            "S4",
+            "H2"
+        ],
+        "P3": [
+            "H1",
+            "S1",
+            "S3",
+            "S4",
+            "H2"
+        ]
+    },
+
+    "traffic": {
+        "source": "H1",
+        "destination": "H2",
+        "level": null,
+        "rate_mbps": null,
+        "duration_seconds": null
+    },
+
+    "utilization": {
+        "links": {},
+        "switches": {}
+    },
+
+    "routing": {
+        "selected_path": "P1",
+        "available_paths": [
+            "P1",
+            "P2",
+            "P3"
+        ]
+    },
+
+    "energy": {
+        "model_type": "active_idle",
+        "parameters": {
+            "active_power_watts": null,
+            "idle_power_watts": null
+        },
+        "state": {}
+    }
+}
