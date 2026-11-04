@@ -1,0 +1,123 @@
+{
+    "project": "Energy-Aware Network Digital Twin",
+    "model_scope": "network_level",
+    "switches": [
+        {
+            "id": "S1",
+            "dpid": 1,
+            "resource_type": "switch",
+            "power_parameters_status": "assigned_simulation_assumptions"
+        },
+        {
+            "id": "S2",
+            "dpid": 2,
+            "resource_type": "switch",
+            "power_parameters_status": "assigned_simulation_assumptions"
+        },
+        {
+            "id": "S3",
+            "dpid": 3,
+            "resource_type": "switch",
+            "power_parameters_status": "assigned_simulation_assumptions"
+        },
+        {
+            "id": "S4",
+            "dpid": 4,
+            "resource_type": "switch",
+            "power_parameters_status": "assigned_simulation_assumptions"
+        }
+    ],
+    "links": [
+        {
+            "id": "L1",
+            "source": "H1",
+            "destination": "S1",
+            "capacity_mbps": null,
+            "resource_type": "link",
+            "monitoring_status": "not_directly_monitored_in_phase_5",
+            "power_parameters_status": "excluded_from_energy_model"
+        },
+        {
+            "id": "L2",
+            "source": "S4",
+            "destination": "H2",
+            "capacity_mbps": null,
+            "resource_type": "link",
+            "monitoring_status": "not_directly_monitored_in_phase_5",
+            "power_parameters_status": "excluded_from_energy_model"
+        },
+        {
+            "id": "L3",
+            "source": "S1",
+            "destination": "S2",
+            "capacity_mbps": 10,
+            "resource_type": "link",
+            "monitoring_status": "not_directly_monitored_in_phase_5",
+            "power_parameters_status": "excluded_from_energy_model"
+        },
+        {
+            "id": "L4",
+            "source": "S2",
+            "destination": "S4",
+            "capacity_mbps": 10,
+            "resource_type": "link",
+            "monitoring_status": "not_directly_monitored_in_phase_5",
+            "power_parameters_status": "excluded_from_energy_model"
+        },
+        {
+            "id": "L5",
+            "source": "S1",
+            "destination": "S3",
+            "capacity_mbps": 10,
+            "resource_type": "link",
+            "monitoring_status": "measured_in_phase_5",
+            "power_parameters_status": "excluded_from_energy_model"
+        },
+        {
+            "id": "L6",
+            "source": "S3",
+            "destination": "S4",
+            "capacity_mbps": 10,
+            "resource_type": "link",
+            "monitoring_status": "measured_in_phase_5",
+            "power_parameters_status": "excluded_from_energy_model"
+        },
+        {
+            "id": "L7",
+            "source": "S1",
+            "destination": "S4",
+            "capacity_mbps": 10,
+            "resource_type": "link",
+            "monitoring_status": "not_directly_monitored_in_phase_5",
+            "power_parameters_status": "excluded_from_energy_model"
+        }
+    ],
+    "paths": {
+        "P1": [
+            "H1",
+            "S1",
+            "S4",
+            "H2"
+        ],
+        "P2": [
+            "H1",
+            "S1",
+            "S2",
+            "S4",
+            "H2"
+        ],
+        "P3": [
+            "H1",
+            "S1",
+            "S3",
+            "S4",
+            "H2"
+        ]
+    },
+    "energy_model": {
+        "type": "active_idle",
+        "power_values_assigned": true,
+        "model_scope": "logical_switches",
+        "measurement_type": "simulation_estimate"
+    }
+}

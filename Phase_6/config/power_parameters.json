@@ -1,0 +1,42 @@
+{
+    "model_type": "active_idle",
+    "model_scope": "logical_switches",
+    "measurement_type": "simulation_estimate",
+    "power_unit": "watts",
+    "energy_unit": "joules",
+    "time_unit": "seconds",
+
+    "nominal_profile": {
+        "profile_name": "generic_logical_switch",
+        "idle_power_watts": 5.0,
+        "active_power_watts": 7.0
+    },
+
+    "sensitivity_scenarios": {
+        "low": {
+            "idle_power_watts": 4.0,
+            "active_power_watts": 5.0
+        },
+        "nominal": {
+            "idle_power_watts": 5.0,
+            "active_power_watts": 7.0
+        },
+        "high": {
+            "idle_power_watts": 6.0,
+            "active_power_watts": 9.0
+        }
+    },
+
+    "applied_to": ["S1", "S2", "S3", "S4"],
+
+    "assumptions": [
+        "Power values are illustrative simulation assumptions, not measured physical power.",
+        "All four logical switches use the same nominal power profile.",
+        "Active means selected for data forwarding during the experiment.",
+        "Idle means not selected for data forwarding; the switch remains powered.",
+        "Idle and active power are constant within each modeled state.",
+        "Switch energy is calculated independently for each logical switch.",
+        "Link energy is excluded to avoid introducing unsupported or double-counted contributions.",
+        "The low, nominal and high scenarios are used for sensitivity analysis."
+    ]
+}
