@@ -1,0 +1,37 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- /home/rameenkhan/CCN-Project/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/rameenkhan/CCN-Project
+collecting ... collected 29 items
+
+Phase_7/tests/test_phase7.py::test_parse_iperf_json PASSED               [  3%]
+Phase_7/tests/test_phase7.py::test_parse_iperf_missing_summary PASSED    [  6%]
+Phase_7/tests/test_phase7.py::test_parse_ping_file PASSED                [ 10%]
+Phase_7/tests/test_phase7.py::test_parse_ping_invalid_file PASSED        [ 13%]
+Phase_7/tests/test_phase7.py::test_parse_ovs_csv PASSED                  [ 17%]
+Phase_7/tests/test_phase7.py::test_parse_ovs_missing_columns PASSED      [ 20%]
+Phase_7/tests/test_phase7.py::test_load_actual_phase5_dataset PASSED     [ 24%]
+Phase_7/tests/test_phase7.py::test_calculate_statistics PASSED           [ 27%]
+Phase_7/tests/test_phase7.py::test_calculate_statistics_single_value PASSED [ 31%]
+Phase_7/tests/test_phase7.py::test_analyze_performance PASSED            [ 34%]
+Phase_7/tests/test_phase7.py::test_performance_measurement_limitations PASSED [ 37%]
+Phase_7/tests/test_phase7.py::test_utilization_classification[10.0-low] PASSED [ 41%]
+Phase_7/tests/test_phase7.py::test_utilization_classification[29.9-low] PASSED [ 44%]
+Phase_7/tests/test_phase7.py::test_utilization_classification[30.0-medium] PASSED [ 48%]
+Phase_7/tests/test_phase7.py::test_utilization_classification[50.0-medium] PASSED [ 51%]
+Phase_7/tests/test_phase7.py::test_utilization_classification[70.0-medium] PASSED [ 55%]
+Phase_7/tests/test_phase7.py::test_utilization_classification[70.1-high] PASSED [ 58%]
+Phase_7/tests/test_phase7.py::test_utilization_classification[90.0-high] PASSED [ 62%]
+Phase_7/tests/test_phase7.py::test_analyze_utilization PASSED            [ 65%]
+Phase_7/tests/test_phase7.py::test_resource_classification_p1 PASSED     [ 68%]
+Phase_7/tests/test_phase7.py::test_resource_classification_p2 PASSED     [ 72%]
+Phase_7/tests/test_phase7.py::test_resource_classification_p3 PASSED     [ 75%]
+Phase_7/tests/test_phase7.py::test_invalid_resource_path PASSED          [ 79%]
+Phase_7/tests/test_phase7.py::test_analyze_all_resources PASSED          [ 82%]
+Phase_7/tests/test_phase7.py::test_energy_analyzer_all_combinations PASSED [ 86%]
+Phase_7/tests/test_phase7.py::test_energy_expected_totals PASSED         [ 89%]
+Phase_7/tests/test_phase7.py::test_energy_lowest_path PASSED             [ 93%]
+Phase_7/tests/test_phase7.py::test_energy_results_are_estimates PASSED   [ 96%]
+Phase_7/tests/test_phase7.py::test_project_dataset_and_analyzers_integration PASSED [100%]
+
+============================== 29 passed in 0.19s ==============================

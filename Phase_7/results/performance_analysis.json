@@ -1,0 +1,111 @@
+{
+    "analysis_type": "measured_network_performance",
+    "measurement_path": "P3",
+    "workloads": {
+        "low": {
+            "run_count": 3,
+            "sender_throughput_mbps": {
+                "mean": 2.0096,
+                "minimum": 2.0094,
+                "maximum": 2.0097,
+                "standard_deviation": 0.0001
+            },
+            "receiver_throughput_mbps": {
+                "mean": 2.0096,
+                "minimum": 2.0094,
+                "maximum": 2.0097,
+                "standard_deviation": 0.0001
+            },
+            "average_rtt_ms": {
+                "mean": 19.28,
+                "minimum": 17.254,
+                "maximum": 20.338,
+                "standard_deviation": 1.7551
+            },
+            "icmp_packet_loss_percent": {
+                "mean": 0.0,
+                "minimum": 0.0,
+                "maximum": 0.0,
+                "standard_deviation": 0.0
+            },
+            "tcp_retransmissions": {
+                "mean": 0.3333,
+                "minimum": 0,
+                "maximum": 1,
+                "standard_deviation": 0.5774
+            }
+        },
+        "medium": {
+            "run_count": 3,
+            "sender_throughput_mbps": {
+                "mean": 5.0153,
+                "minimum": 5.015,
+                "maximum": 5.0156,
+                "standard_deviation": 0.0003
+            },
+            "receiver_throughput_mbps": {
+                "mean": 4.9996,
+                "minimum": 4.9835,
+                "maximum": 5.0084,
+                "standard_deviation": 0.0139
+            },
+            "average_rtt_ms": {
+                "mean": 36.349,
+                "minimum": 29.22,
+                "maximum": 46.907,
+                "standard_deviation": 9.3288
+            },
+            "icmp_packet_loss_percent": {
+                "mean": 0.1203,
+                "minimum": 0.0,
+                "maximum": 0.361,
+                "standard_deviation": 0.2084
+            },
+            "tcp_retransmissions": {
+                "mean": 0,
+                "minimum": 0,
+                "maximum": 0,
+                "standard_deviation": 0.0
+            }
+        },
+        "high": {
+            "run_count": 3,
+            "sender_throughput_mbps": {
+                "mean": 8.0034,
+                "minimum": 8.0031,
+                "maximum": 8.0037,
+                "standard_deviation": 0.0003
+            },
+            "receiver_throughput_mbps": {
+                "mean": 7.9789,
+                "minimum": 7.9657,
+                "maximum": 8.0019,
+                "standard_deviation": 0.02
+            },
+            "average_rtt_ms": {
+                "mean": 117.717,
+                "minimum": 101.963,
+                "maximum": 136.343,
+                "standard_deviation": 17.369
+            },
+            "icmp_packet_loss_percent": {
+                "mean": 0.2377,
+                "minimum": 0.0,
+                "maximum": 0.3597,
+                "standard_deviation": 0.2059
+            },
+            "tcp_retransmissions": {
+                "mean": 0.3333,
+                "minimum": 0,
+                "maximum": 1,
+                "standard_deviation": 0.5774
+            }
+        }
+    },
+    "limitations": [
+        "Performance measurements represent the tested P3 path.",
+        "P1 and P2 performance has not been measured in these experiments.",
+        "ICMP packet loss is not TCP packet loss.",
+        "Only three repetitions are available per workload."
+    ]
+}

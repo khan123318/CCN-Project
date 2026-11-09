@@ -1,0 +1,100 @@
+{
+    "analysis_type": "measured_link_utilization",
+    "measurement_path": "P3",
+    "thresholds": {
+        "low_percent": 30.0,
+        "high_percent": 70.0
+    },
+    "workloads": {
+        "low": {
+            "s1_to_s3": {
+                "run_count": 3,
+                "mean_utilization_percent": 20.3119,
+                "minimum_utilization_percent": 20.2269,
+                "maximum_utilization_percent": 20.4273,
+                "classification": "low",
+                "run_average_utilization_percent": [
+                    20.2814,
+                    20.4273,
+                    20.2269
+                ],
+                "sample_count": 155
+            },
+            "s3_to_s4": {
+                "run_count": 3,
+                "mean_utilization_percent": 20.2673,
+                "minimum_utilization_percent": 20.2222,
+                "maximum_utilization_percent": 20.291,
+                "classification": "low",
+                "run_average_utilization_percent": [
+                    20.291,
+                    20.2888,
+                    20.2222
+                ],
+                "sample_count": 155
+            }
+        },
+        "medium": {
+            "s1_to_s3": {
+                "run_count": 3,
+                "mean_utilization_percent": 50.0752,
+                "minimum_utilization_percent": 49.8965,
+                "maximum_utilization_percent": 50.2801,
+                "classification": "medium",
+                "run_average_utilization_percent": [
+                    50.0491,
+                    49.8965,
+                    50.2801
+                ],
+                "sample_count": 157
+            },
+            "s3_to_s4": {
+                "run_count": 3,
+                "mean_utilization_percent": 50.3438,
+                "minimum_utilization_percent": 50.2278,
+                "maximum_utilization_percent": 50.5251,
+                "classification": "medium",
+                "run_average_utilization_percent": [
+                    50.2278,
+                    50.5251,
+                    50.2785
+                ],
+                "sample_count": 157
+            }
+        },
+        "high": {
+            "s1_to_s3": {
+                "run_count": 3,
+                "mean_utilization_percent": 80.1243,
+                "minimum_utilization_percent": 80.0253,
+                "maximum_utilization_percent": 80.1835,
+                "classification": "high",
+                "run_average_utilization_percent": [
+                    80.1641,
+                    80.1835,
+                    80.0253
+                ],
+                "sample_count": 158
+            },
+            "s3_to_s4": {
+                "run_count": 3,
+                "mean_utilization_percent": 80.171,
+                "minimum_utilization_percent": 80.0588,
+                "maximum_utilization_percent": 80.3297,
+                "classification": "high",
+                "run_average_utilization_percent": [
+                    80.0588,
+                    80.3297,
+                    80.1245
+                ],
+                "sample_count": 158
+            }
+        }
+    },
+    "limitations": [
+        "Only links monitored in Phase 5 are analyzed.",
+        "P1 and P2 link utilization has not been measured.",
+        "Utilization is network traffic activity, not electrical power.",
+        "Classification is based on the mean of run-level averages."
+    ]
+}

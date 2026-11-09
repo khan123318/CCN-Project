@@ -1,0 +1,601 @@
+{
+    "analysis_type": "phase6_energy_model_reuse",
+    "measurement_type": "simulation_estimate",
+    "duration_seconds": 60,
+    "candidate_paths": [
+        "P1",
+        "P2",
+        "P3"
+    ],
+    "scenarios": [
+        "low",
+        "nominal",
+        "high"
+    ],
+    "path_results": {
+        "P1": {
+            "scenarios": {
+                "low": {
+                    "model_type": "active_idle",
+                    "measurement_type": "simulation_estimate",
+                    "scenario": "low",
+                    "selected_path": "P1",
+                    "path_nodes": [
+                        "H1",
+                        "S1",
+                        "S4",
+                        "H2"
+                    ],
+                    "duration_seconds": 60,
+                    "active_switches": [
+                        "S1",
+                        "S4"
+                    ],
+                    "idle_switches": [
+                        "S2",
+                        "S3"
+                    ],
+                    "idle_power_watts": 4.0,
+                    "active_power_watts": 5.0,
+                    "switch_results": [
+                        {
+                            "switch_id": "S1",
+                            "state": "active",
+                            "power_watts": 5.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 300.0
+                        },
+                        {
+                            "switch_id": "S2",
+                            "state": "idle",
+                            "power_watts": 4.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 240.0
+                        },
+                        {
+                            "switch_id": "S3",
+                            "state": "idle",
+                            "power_watts": 4.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 240.0
+                        },
+                        {
+                            "switch_id": "S4",
+                            "state": "active",
+                            "power_watts": 5.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 300.0
+                        }
+                    ],
+                    "total_energy_joules": 1080.0,
+                    "energy_unit": "joules",
+                    "physical_power_measurement": false
+                },
+                "nominal": {
+                    "model_type": "active_idle",
+                    "measurement_type": "simulation_estimate",
+                    "scenario": "nominal",
+                    "selected_path": "P1",
+                    "path_nodes": [
+                        "H1",
+                        "S1",
+                        "S4",
+                        "H2"
+                    ],
+                    "duration_seconds": 60,
+                    "active_switches": [
+                        "S1",
+                        "S4"
+                    ],
+                    "idle_switches": [
+                        "S2",
+                        "S3"
+                    ],
+                    "idle_power_watts": 5.0,
+                    "active_power_watts": 7.0,
+                    "switch_results": [
+                        {
+                            "switch_id": "S1",
+                            "state": "active",
+                            "power_watts": 7.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 420.0
+                        },
+                        {
+                            "switch_id": "S2",
+                            "state": "idle",
+                            "power_watts": 5.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 300.0
+                        },
+                        {
+                            "switch_id": "S3",
+                            "state": "idle",
+                            "power_watts": 5.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 300.0
+                        },
+                        {
+                            "switch_id": "S4",
+                            "state": "active",
+                            "power_watts": 7.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 420.0
+                        }
+                    ],
+                    "total_energy_joules": 1440.0,
+                    "energy_unit": "joules",
+                    "physical_power_measurement": false
+                },
+                "high": {
+                    "model_type": "active_idle",
+                    "measurement_type": "simulation_estimate",
+                    "scenario": "high",
+                    "selected_path": "P1",
+                    "path_nodes": [
+                        "H1",
+                        "S1",
+                        "S4",
+                        "H2"
+                    ],
+                    "duration_seconds": 60,
+                    "active_switches": [
+                        "S1",
+                        "S4"
+                    ],
+                    "idle_switches": [
+                        "S2",
+                        "S3"
+                    ],
+                    "idle_power_watts": 6.0,
+                    "active_power_watts": 9.0,
+                    "switch_results": [
+                        {
+                            "switch_id": "S1",
+                            "state": "active",
+                            "power_watts": 9.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 540.0
+                        },
+                        {
+                            "switch_id": "S2",
+                            "state": "idle",
+                            "power_watts": 6.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 360.0
+                        },
+                        {
+                            "switch_id": "S3",
+                            "state": "idle",
+                            "power_watts": 6.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 360.0
+                        },
+                        {
+                            "switch_id": "S4",
+                            "state": "active",
+                            "power_watts": 9.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 540.0
+                        }
+                    ],
+                    "total_energy_joules": 1800.0,
+                    "energy_unit": "joules",
+                    "physical_power_measurement": false
+                }
+            }
+        },
+        "P2": {
+            "scenarios": {
+                "low": {
+                    "model_type": "active_idle",
+                    "measurement_type": "simulation_estimate",
+                    "scenario": "low",
+                    "selected_path": "P2",
+                    "path_nodes": [
+                        "H1",
+                        "S1",
+                        "S2",
+                        "S4",
+                        "H2"
+                    ],
+                    "duration_seconds": 60,
+                    "active_switches": [
+                        "S1",
+                        "S2",
+                        "S4"
+                    ],
+                    "idle_switches": [
+                        "S3"
+                    ],
+                    "idle_power_watts": 4.0,
+                    "active_power_watts": 5.0,
+                    "switch_results": [
+                        {
+                            "switch_id": "S1",
+                            "state": "active",
+                            "power_watts": 5.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 300.0
+                        },
+                        {
+                            "switch_id": "S2",
+                            "state": "active",
+                            "power_watts": 5.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 300.0
+                        },
+                        {
+                            "switch_id": "S3",
+                            "state": "idle",
+                            "power_watts": 4.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 240.0
+                        },
+                        {
+                            "switch_id": "S4",
+                            "state": "active",
+                            "power_watts": 5.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 300.0
+                        }
+                    ],
+                    "total_energy_joules": 1140.0,
+                    "energy_unit": "joules",
+                    "physical_power_measurement": false
+                },
+                "nominal": {
+                    "model_type": "active_idle",
+                    "measurement_type": "simulation_estimate",
+                    "scenario": "nominal",
+                    "selected_path": "P2",
+                    "path_nodes": [
+                        "H1",
+                        "S1",
+                        "S2",
+                        "S4",
+                        "H2"
+                    ],
+                    "duration_seconds": 60,
+                    "active_switches": [
+                        "S1",
+                        "S2",
+                        "S4"
+                    ],
+                    "idle_switches": [
+                        "S3"
+                    ],
+                    "idle_power_watts": 5.0,
+                    "active_power_watts": 7.0,
+                    "switch_results": [
+                        {
+                            "switch_id": "S1",
+                            "state": "active",
+                            "power_watts": 7.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 420.0
+                        },
+                        {
+                            "switch_id": "S2",
+                            "state": "active",
+                            "power_watts": 7.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 420.0
+                        },
+                        {
+                            "switch_id": "S3",
+                            "state": "idle",
+                            "power_watts": 5.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 300.0
+                        },
+                        {
+                            "switch_id": "S4",
+                            "state": "active",
+                            "power_watts": 7.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 420.0
+                        }
+                    ],
+                    "total_energy_joules": 1560.0,
+                    "energy_unit": "joules",
+                    "physical_power_measurement": false
+                },
+                "high": {
+                    "model_type": "active_idle",
+                    "measurement_type": "simulation_estimate",
+                    "scenario": "high",
+                    "selected_path": "P2",
+                    "path_nodes": [
+                        "H1",
+                        "S1",
+                        "S2",
+                        "S4",
+                        "H2"
+                    ],
+                    "duration_seconds": 60,
+                    "active_switches": [
+                        "S1",
+                        "S2",
+                        "S4"
+                    ],
+                    "idle_switches": [
+                        "S3"
+                    ],
+                    "idle_power_watts": 6.0,
+                    "active_power_watts": 9.0,
+                    "switch_results": [
+                        {
+                            "switch_id": "S1",
+                            "state": "active",
+                            "power_watts": 9.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 540.0
+                        },
+                        {
+                            "switch_id": "S2",
+                            "state": "active",
+                            "power_watts": 9.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 540.0
+                        },
+                        {
+                            "switch_id": "S3",
+                            "state": "idle",
+                            "power_watts": 6.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 360.0
+                        },
+                        {
+                            "switch_id": "S4",
+                            "state": "active",
+                            "power_watts": 9.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 540.0
+                        }
+                    ],
+                    "total_energy_joules": 1980.0,
+                    "energy_unit": "joules",
+                    "physical_power_measurement": false
+                }
+            }
+        },
+        "P3": {
+            "scenarios": {
+                "low": {
+                    "model_type": "active_idle",
+                    "measurement_type": "simulation_estimate",
+                    "scenario": "low",
+                    "selected_path": "P3",
+                    "path_nodes": [
+                        "H1",
+                        "S1",
+                        "S3",
+                        "S4",
+                        "H2"
+                    ],
+                    "duration_seconds": 60,
+                    "active_switches": [
+                        "S1",
+                        "S3",
+                        "S4"
+                    ],
+                    "idle_switches": [
+                        "S2"
+                    ],
+                    "idle_power_watts": 4.0,
+                    "active_power_watts": 5.0,
+                    "switch_results": [
+                        {
+                            "switch_id": "S1",
+                            "state": "active",
+                            "power_watts": 5.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 300.0
+                        },
+                        {
+                            "switch_id": "S2",
+                            "state": "idle",
+                            "power_watts": 4.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 240.0
+                        },
+                        {
+                            "switch_id": "S3",
+                            "state": "active",
+                            "power_watts": 5.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 300.0
+                        },
+                        {
+                            "switch_id": "S4",
+                            "state": "active",
+                            "power_watts": 5.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 300.0
+                        }
+                    ],
+                    "total_energy_joules": 1140.0,
+                    "energy_unit": "joules",
+                    "physical_power_measurement": false
+                },
+                "nominal": {
+                    "model_type": "active_idle",
+                    "measurement_type": "simulation_estimate",
+                    "scenario": "nominal",
+                    "selected_path": "P3",
+                    "path_nodes": [
+                        "H1",
+                        "S1",
+                        "S3",
+                        "S4",
+                        "H2"
+                    ],
+                    "duration_seconds": 60,
+                    "active_switches": [
+                        "S1",
+                        "S3",
+                        "S4"
+                    ],
+                    "idle_switches": [
+                        "S2"
+                    ],
+                    "idle_power_watts": 5.0,
+                    "active_power_watts": 7.0,
+                    "switch_results": [
+                        {
+                            "switch_id": "S1",
+                            "state": "active",
+                            "power_watts": 7.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 420.0
+                        },
+                        {
+                            "switch_id": "S2",
+                            "state": "idle",
+                            "power_watts": 5.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 300.0
+                        },
+                        {
+                            "switch_id": "S3",
+                            "state": "active",
+                            "power_watts": 7.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 420.0
+                        },
+                        {
+                            "switch_id": "S4",
+                            "state": "active",
+                            "power_watts": 7.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 420.0
+                        }
+                    ],
+                    "total_energy_joules": 1560.0,
+                    "energy_unit": "joules",
+                    "physical_power_measurement": false
+                },
+                "high": {
+                    "model_type": "active_idle",
+                    "measurement_type": "simulation_estimate",
+                    "scenario": "high",
+                    "selected_path": "P3",
+                    "path_nodes": [
+                        "H1",
+                        "S1",
+                        "S3",
+                        "S4",
+                        "H2"
+                    ],
+                    "duration_seconds": 60,
+                    "active_switches": [
+                        "S1",
+                        "S3",
+                        "S4"
+                    ],
+                    "idle_switches": [
+                        "S2"
+                    ],
+                    "idle_power_watts": 6.0,
+                    "active_power_watts": 9.0,
+                    "switch_results": [
+                        {
+                            "switch_id": "S1",
+                            "state": "active",
+                            "power_watts": 9.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 540.0
+                        },
+                        {
+                            "switch_id": "S2",
+                            "state": "idle",
+                            "power_watts": 6.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 360.0
+                        },
+                        {
+                            "switch_id": "S3",
+                            "state": "active",
+                            "power_watts": 9.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 540.0
+                        },
+                        {
+                            "switch_id": "S4",
+                            "state": "active",
+                            "power_watts": 9.0,
+                            "duration_seconds": 60,
+                            "energy_joules": 540.0
+                        }
+                    ],
+                    "total_energy_joules": 1980.0,
+                    "energy_unit": "joules",
+                    "physical_power_measurement": false
+                }
+            }
+        }
+    },
+    "scenario_comparisons": {
+        "low": {
+            "ranking_lowest_energy_first": [
+                {
+                    "path": "P1",
+                    "total_energy_joules": 1080.0
+                },
+                {
+                    "path": "P2",
+                    "total_energy_joules": 1140.0
+                },
+                {
+                    "path": "P3",
+                    "total_energy_joules": 1140.0
+                }
+            ],
+            "lowest_energy_path": "P1"
+        },
+        "nominal": {
+            "ranking_lowest_energy_first": [
+                {
+                    "path": "P1",
+                    "total_energy_joules": 1440.0
+                },
+                {
+                    "path": "P2",
+                    "total_energy_joules": 1560.0
+                },
+                {
+                    "path": "P3",
+                    "total_energy_joules": 1560.0
+                }
+            ],
+            "lowest_energy_path": "P1"
+        },
+        "high": {
+            "ranking_lowest_energy_first": [
+                {
+                    "path": "P1",
+                    "total_energy_joules": 1800.0
+                },
+                {
+                    "path": "P2",
+                    "total_energy_joules": 1980.0
+                },
+                {
+                    "path": "P3",
+                    "total_energy_joules": 1980.0
+                }
+            ],
+            "lowest_energy_path": "P1"
+        }
+    },
+    "limitations": [
+        "Energy values are estimates from the Phase 6 active-idle model.",
+        "Power parameters are documented simulation assumptions.",
+        "No physical electrical power measurements are performed.",
+        "The model covers logical switches, not total VM or host energy.",
+        "Phase 5 link utilization is not converted directly into watts.",
+        "P1, P2 and P3 energy comparisons do not establish their network performance.",
+        "Actual traffic routing must be independently verified before attributing measured performance to a path."
+    ]
+}

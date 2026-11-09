@@ -1,0 +1,98 @@
+{
+    "analysis_type": "logical_switch_resource_allocation",
+    "measurement_type": "topology_based_classification",
+    "resource_scope": "logical_switches",
+    "switch_inventory": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+    ],
+    "path_definitions": {
+        "P1": [
+            "S1",
+            "S4"
+        ],
+        "P2": [
+            "S1",
+            "S2",
+            "S4"
+        ],
+        "P3": [
+            "S1",
+            "S3",
+            "S4"
+        ]
+    },
+    "path_analysis": {
+        "P1": {
+            "selected_path": "P1",
+            "path_switches": [
+                "S1",
+                "S4"
+            ],
+            "active_switches": [
+                "S1",
+                "S4"
+            ],
+            "idle_switches": [
+                "S2",
+                "S3"
+            ],
+            "total_switch_count": 4,
+            "active_switch_count": 2,
+            "idle_switch_count": 2,
+            "active_resource_percentage": 50.0,
+            "idle_resource_percentage": 50.0
+        },
+        "P2": {
+            "selected_path": "P2",
+            "path_switches": [
+                "S1",
+                "S2",
+                "S4"
+            ],
+            "active_switches": [
+                "S1",
+                "S2",
+                "S4"
+            ],
+            "idle_switches": [
+                "S3"
+            ],
+            "total_switch_count": 4,
+            "active_switch_count": 3,
+            "idle_switch_count": 1,
+            "active_resource_percentage": 75.0,
+            "idle_resource_percentage": 25.0
+        },
+        "P3": {
+            "selected_path": "P3",
+            "path_switches": [
+                "S1",
+                "S3",
+                "S4"
+            ],
+            "active_switches": [
+                "S1",
+                "S3",
+                "S4"
+            ],
+            "idle_switches": [
+                "S2"
+            ],
+            "total_switch_count": 4,
+            "active_switch_count": 3,
+            "idle_switch_count": 1,
+            "active_resource_percentage": 75.0,
+            "idle_resource_percentage": 25.0
+        }
+    },
+    "limitations": [
+        "Resource classification is based on configured path membership.",
+        "Active means included in the selected path.",
+        "Idle means not included in the selected path; it does not mean powered off.",
+        "This analysis does not measure CPU, memory, physical power, or hardware utilization.",
+        "The four logical switches are virtual OVS switches and are not four separately powered physical devices."
+    ]
+}

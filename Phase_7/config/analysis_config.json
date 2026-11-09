@@ -1,0 +1,64 @@
+{
+    "phase": "Phase 7",
+    "project": "Energy-Aware Network Digital Twin",
+
+    "input_sources": {
+        "phase_5_raw_data": "Phase_5/data/raw",
+        "phase_6_resource_inventory": "Phase_6/config/resource_inventory.json",
+        "phase_6_power_parameters": "Phase_6/config/power_parameters.json"
+    },
+
+    "workloads": {
+        "low": {
+            "target_bandwidth_mbps": 2
+        },
+        "medium": {
+            "target_bandwidth_mbps": 5
+        },
+        "high": {
+            "target_bandwidth_mbps": 8
+        },
+        "repetitions": 3,
+        "duration_seconds": 60
+    },
+
+    "utilization_thresholds": {
+        "low_percent": 30.0,
+        "high_percent": 70.0
+    },
+
+    "energy_analysis": {
+        "scenarios": [
+            "low",
+            "nominal",
+            "high"
+        ],
+        "candidate_paths": [
+            "P1",
+            "P2",
+            "P3"
+        ],
+        "duration_seconds": 60
+    },
+
+    "performance_metrics": {
+        "analyze_throughput": true,
+        "analyze_latency": true,
+        "analyze_packet_loss": true,
+        "analyze_utilization": true
+    },
+
+    "qos_policy": {
+        "throughput_minimum_mbps": null,
+        "latency_maximum_ms": null,
+        "packet_loss_maximum_percent": null,
+        "policy_status": "not_yet_calibrated"
+    },
+
+    "analysis_policy": {
+        "require_all_three_repetitions": true,
+        "exclude_preliminary_runs": true,
+        "allow_unmeasured_path_performance_claims": false,
+        "distinguish_measured_and_estimated_energy": true
+    }
+}
