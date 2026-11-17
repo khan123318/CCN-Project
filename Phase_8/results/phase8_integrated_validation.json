@@ -1,0 +1,180 @@
+{
+  "measurement_type": "live OVS counters and controlled traffic",
+  "switching_connectivity": [
+    {
+      "path": "P2",
+      "received_packets": 3,
+      "connectivity_passed": true
+    },
+    {
+      "path": "P3",
+      "received_packets": 3,
+      "connectivity_passed": true
+    },
+    {
+      "path": "P1",
+      "received_packets": 3,
+      "connectivity_passed": true
+    },
+    {
+      "path": "P2",
+      "received_packets": 3,
+      "connectivity_passed": true
+    },
+    {
+      "path": "P1",
+      "received_packets": 3,
+      "connectivity_passed": true
+    }
+  ],
+  "switching_connectivity_passed": true,
+  "per_path_measurements": [
+    {
+      "path": "P1",
+      "connectivity": "passed",
+      "average_latency_ms": 0.06,
+      "throughput_mbps": 9.59,
+      "path_link_tx_byte_deltas": {
+        "s1/s1-eth4": 7217706
+      },
+      "traffic_observed_on_all_path_links": true
+    },
+    {
+      "path": "P2",
+      "connectivity": "passed",
+      "average_latency_ms": 0.165,
+      "throughput_mbps": 9.58,
+      "path_link_tx_byte_deltas": {
+        "s1/s1-eth2": 7217706,
+        "s2/s2-eth2": 7217706
+      },
+      "traffic_observed_on_all_path_links": true
+    },
+    {
+      "path": "P3",
+      "connectivity": "passed",
+      "average_latency_ms": 0.105,
+      "throughput_mbps": 9.59,
+      "path_link_tx_byte_deltas": {
+        "s1/s1-eth3": 7217706,
+        "s3/s3-eth2": 7217706
+      },
+      "traffic_observed_on_all_path_links": true
+    }
+  ],
+  "all_paths_carried_traffic": true,
+  "no_feasible_path_test": {
+    "optimizer_result": {
+      "project": "Energy-Aware Network Digital Twin",
+      "phase": 8,
+      "optimization": "QoS-constrained energy-aware path selection",
+      "measurement_type": "simulation_estimate",
+      "selection_mode": "recommendation_only",
+      "demand_mbps": 2.0,
+      "duration_seconds": 4,
+      "power_scenario": "nominal",
+      "capacity_constraint": "projected_load <= configured_link_capacity",
+      "selected_path": null,
+      "selected_energy_joules": null,
+      "candidates": [
+        {
+          "path": "P1",
+          "feasible": false,
+          "estimated_energy_joules": 96.0,
+          "active_switches": [
+            "S1",
+            "S4"
+          ],
+          "link_evaluation": [
+            {
+              "link": "L7",
+              "capacity_mbps": 10,
+              "observed_tx_mbps": 10.0,
+              "additional_demand_mbps": 2.0,
+              "projected_load_mbps": 12.0,
+              "projected_utilization_percent": 120.0,
+              "feasible": false
+            }
+          ]
+        },
+        {
+          "path": "P2",
+          "feasible": false,
+          "estimated_energy_joules": 104.0,
+          "active_switches": [
+            "S1",
+            "S2",
+            "S4"
+          ],
+          "link_evaluation": [
+            {
+              "link": "L3",
+              "capacity_mbps": 10,
+              "observed_tx_mbps": 10.0,
+              "additional_demand_mbps": 2.0,
+              "projected_load_mbps": 12.0,
+              "projected_utilization_percent": 120.0,
+              "feasible": false
+            },
+            {
+              "link": "L4",
+              "capacity_mbps": 10,
+              "observed_tx_mbps": 10.0,
+              "additional_demand_mbps": 2.0,
+              "projected_load_mbps": 12.0,
+              "projected_utilization_percent": 120.0,
+              "feasible": false
+            }
+          ]
+        },
+        {
+          "path": "P3",
+          "feasible": false,
+          "estimated_energy_joules": 104.0,
+          "active_switches": [
+            "S1",
+            "S3",
+            "S4"
+          ],
+          "link_evaluation": [
+            {
+              "link": "L5",
+              "capacity_mbps": 10,
+              "observed_tx_mbps": 10.0,
+              "additional_demand_mbps": 2.0,
+              "projected_load_mbps": 12.0,
+              "projected_utilization_percent": 120.0,
+              "feasible": false
+            },
+            {
+              "link": "L6",
+              "capacity_mbps": 10,
+              "observed_tx_mbps": 10.0,
+              "additional_demand_mbps": 2.0,
+              "projected_load_mbps": 12.0,
+              "projected_utilization_percent": 120.0,
+              "feasible": false
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Path selection is a recommendation; Ryu rules are not changed.",
+        "Only configured link capacity is enforced as a QoS constraint.",
+        "TX telemetry represents one direction, not bidirectional traffic.",
+        "Projected load assumes existing traffic remains during admission.",
+        "Energy values are simulation estimates, not physical measurements."
+      ]
+    },
+    "controller_path_before": "P3",
+    "controller_path_after": "P3",
+    "passed": true,
+    "note": "Synthetic full-capacity telemetry was used for this case."
+  },
+  "limitations": [
+    "Throughput and latency are measured after path selection; they are not optimizer-enforced QoS constraints.",
+    "REST acceptance/status does not independently confirm OpenFlow barrier completion.",
+    "The no-feasible case uses synthetic capacity telemetry, not live overload.",
+    "OVS counters are virtual network measurements, not physical switch energy measurements."
+  ]
+}

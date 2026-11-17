@@ -1,0 +1,102 @@
+{
+    "project": "Energy-Aware Network Digital Twin",
+    "phase": 8,
+    "optimization": "QoS-constrained energy-aware path selection",
+    "measurement_type": "simulation_estimate",
+    "selection_mode": "recommendation_only",
+    "demand_mbps": 2.0,
+    "duration_seconds": 5.0,
+    "power_scenario": "nominal",
+    "capacity_constraint": "projected_load <= configured_link_capacity",
+    "selected_path": "P1",
+    "selected_energy_joules": 120.0,
+    "candidates": [
+        {
+            "path": "P1",
+            "feasible": true,
+            "estimated_energy_joules": 120.0,
+            "active_switches": [
+                "S1",
+                "S4"
+            ],
+            "link_evaluation": [
+                {
+                    "link": "L7",
+                    "capacity_mbps": 10,
+                    "observed_tx_mbps": 0.0,
+                    "additional_demand_mbps": 2.0,
+                    "projected_load_mbps": 2.0,
+                    "projected_utilization_percent": 20.0,
+                    "feasible": true
+                }
+            ]
+        },
+        {
+            "path": "P2",
+            "feasible": true,
+            "estimated_energy_joules": 130.0,
+            "active_switches": [
+                "S1",
+                "S2",
+                "S4"
+            ],
+            "link_evaluation": [
+                {
+                    "link": "L3",
+                    "capacity_mbps": 10,
+                    "observed_tx_mbps": 0.0,
+                    "additional_demand_mbps": 2.0,
+                    "projected_load_mbps": 2.0,
+                    "projected_utilization_percent": 20.0,
+                    "feasible": true
+                },
+                {
+                    "link": "L4",
+                    "capacity_mbps": 10,
+                    "observed_tx_mbps": 0.0,
+                    "additional_demand_mbps": 2.0,
+                    "projected_load_mbps": 2.0,
+                    "projected_utilization_percent": 20.0,
+                    "feasible": true
+                }
+            ]
+        },
+        {
+            "path": "P3",
+            "feasible": true,
+            "estimated_energy_joules": 130.0,
+            "active_switches": [
+                "S1",
+                "S3",
+                "S4"
+            ],
+            "link_evaluation": [
+                {
+                    "link": "L5",
+                    "capacity_mbps": 10,
+                    "observed_tx_mbps": 2.3002,
+                    "additional_demand_mbps": 2.0,
+                    "projected_load_mbps": 4.3002,
+                    "projected_utilization_percent": 43.0,
+                    "feasible": true
+                },
+                {
+                    "link": "L6",
+                    "capacity_mbps": 10,
+                    "observed_tx_mbps": 2.3002,
+                    "additional_demand_mbps": 2.0,
+                    "projected_load_mbps": 4.3002,
+                    "projected_utilization_percent": 43.0,
+                    "feasible": true
+                }
+            ]
+        }
+    ],
+    "limitations": [
+        "Path selection is a recommendation; Ryu rules are not changed.",
+        "Only configured link capacity is enforced as a QoS constraint.",
+        "TX telemetry represents one direction, not bidirectional traffic.",
+        "Projected load assumes existing traffic remains during admission.",
+        "Energy values are simulation estimates, not physical measurements."
+    ]
+}

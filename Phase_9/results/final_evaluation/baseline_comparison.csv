@@ -1,0 +1,4 @@
+Path,Throughput_Mbps,Throughput_StdDev_Mbps,Average_RTT_ms,Packet_Loss_Percent,Active_Links
+P1,9.5567,0.0153,0.0917,0.0,L14
+P2,9.55,0.01,0.082,0.0,L12; L24
+P3,9.5467,0.0115,0.0923,0.0,L13; L34
