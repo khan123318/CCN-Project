@@ -278,7 +278,42 @@ def main():
             json.dumps(iperf_data, indent=2)
         )
 
-        print("\nExperiment completed successfully.")
+        # Update the Digital Twin from the completed OVS telemetry.
+        twin_output_dir = (
+            PROJECT_ROOT / "Phase_5" / "data" / "processed"
+        )
+        twin_output_dir.mkdir(parents=True, exist_ok=True)
+
+        twin_file = twin_output_dir / f"{prefix}_twin.json"
+
+        twin_command = [
+            sys.executable,
+            str(MONITOR_DIR / "csv_to_digital_twin.py"),
+            "--input",
+            str(ovs_file),
+            "--output",
+            str(twin_file),
+        ]
+
+        twin_result = subprocess.run(
+            twin_command,
+            capture_output=True,
+            text=True,
+        )
+
+        if twin_result.returncode != 0:
+            print(
+                "\nWARNING: Experiment data collection completed, "
+                "but the Digital Twin update failed.",
+                file=sys.stderr
+            )
+            print(twin_result.stdout, file=sys.stderr)
+            print(twin_result.stderr, file=sys.stderr)
+        else:
+            print(twin_result.stdout)
+            print(f"Digital Twin state: {twin_file}")
+
+        print("\nExperiment data collection completed successfully.")
         print(f"iperf3 results: {iperf_file}")
         print(f"Ping results:   {ping_file}")
         print(f"OVS results:    {ovs_file}")

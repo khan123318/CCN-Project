@@ -1,0 +1,4 @@
+Metric,Test,F_statistic,p_value,Degrees_of_freedom,Interpretation
+Throughput,One-way ANOVA,0.4999999999999493,0.6297376093294733,"2,6",No statistically significant difference at alpha=0.05
+Average RTT,One-way ANOVA,0.6861702127659576,0.5390606220425751,"2,6",No statistically significant difference at alpha=0.05
+Packet loss,One-way ANOVA,,,"2,6",Not computed: no within-group variation

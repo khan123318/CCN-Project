@@ -1,0 +1,6 @@
+link,tx_mbps
+s1_to_s2,10.0
+s2_to_s4,10.0
+s1_to_s3,10.0
+s3_to_s4,10.0
+s1_to_s4,10.0

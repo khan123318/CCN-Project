@@ -11,9 +11,13 @@ from datetime import datetime, timezone
 
 LINK_CAPACITY_BPS = 10_000_000
 
+# One TX-counter interface per inter-switch link.
 INTERFACES = {
+    "s1_to_s2": ("s1", "s1-eth2"),
+    "s2_to_s4": ("s2", "s2-eth2"),
     "s1_to_s3": ("s1", "s1-eth3"),
     "s3_to_s4": ("s3", "s3-eth2"),
+    "s1_to_s4": ("s1", "s1-eth4"),
 }
 
 
@@ -70,7 +74,7 @@ def get_tx_bytes(switch, interface):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Monitor P3 Open vSwitch link utilization"
+        description="Monitor all inter-switch Open vSwitch link utilization"
     )
 
     parser.add_argument("--duration", type=int, default=60)

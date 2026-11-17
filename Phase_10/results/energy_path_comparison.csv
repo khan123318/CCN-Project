@@ -1,0 +1,10 @@
+Path,Scenario,Duration_Seconds,Active_Switches,Idle_Switches,Active_Power_W,Idle_Power_W,Estimated_Energy_J,Measurement_Type
+P1,low,5.0,2,2,5.0,4.0,90.0,simulation_estimate
+P2,low,5.0,3,1,5.0,4.0,95.0,simulation_estimate
+P3,low,5.0,3,1,5.0,4.0,95.0,simulation_estimate
+P1,nominal,5.0,2,2,7.0,5.0,120.0,simulation_estimate
+P2,nominal,5.0,3,1,7.0,5.0,130.0,simulation_estimate
+P3,nominal,5.0,3,1,7.0,5.0,130.0,simulation_estimate
+P1,high,5.0,2,2,9.0,6.0,150.0,simulation_estimate
+P2,high,5.0,3,1,9.0,6.0,165.0,simulation_estimate
+P3,high,5.0,3,1,9.0,6.0,165.0,simulation_estimate
